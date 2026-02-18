@@ -3,15 +3,13 @@ Many people who exercise casually use mobile apps to track their workouts, but m
 
 Most workout-tracking apps require extensive manual data entry, multi-step navigation, or advanced metrics and features that casual users are not familiar with. Furthermore, these apps usually require account creation and often paid subscriptions. As a result, this requires users to share personal information, manage a password, sign up for subscriptions, which we get enough of in digital life. Casual users simply want to record their exercises, weights, sets but find these apps cluttered and time-consuming to figure out. This leads to inconsistent usage, distraction from workouts, frustration, etc. and results in many users abandoning tracking altogether. 
 
+This project will focus on creating a simplified workout tracking application that enables users to start recording workouts upon opening, simpler interface, basic analytics and routine creation. Users will not have to worry about account creation or learning advanced features, which can distract from exercise. This product is not a full-scale replacement to existing fitness trackers, but a lightweight alternative tailored to casual users that value simplicity and navigation. Users can also customize their routine and sequence of exercises, weights, and sets. Simplifying navigation and learning curve will help users maintain consistent habits, reduce distractions during exercise, and track progress.
 
 ## End User Profile
 Write end user profile here (1-2 paragraphs) - Description of what our primary end user "looks like", capabilities, deficiencies, and reasoning.
-
+.
 # Assignment 1: Problem statement and EUP (Due Friday, 20 Feb)
-### 1. Problem Statement
-- Context: Workout tracking of progress and routine-building.
-- Problem: Workout tracking apps can have complicated navigation and may support limited customization. Some features are paywalled or require account creation for access. Subscription-based features that withhold information on your body performance, workout progress, etc. Leads to distractions from the workout and tedious preparation to set up routines.
-- Purpose: Designed to be simplistic and easily customizable in workout creation and tracking.
+### 1. Problem Statement - Ready for review
  
 ### 2. End User Profile
 - Age Range: 18+
