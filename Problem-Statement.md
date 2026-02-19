@@ -6,17 +6,37 @@ Most workout-tracking apps require extensive manual data entry, multi-step navig
 This project will focus on creating a simplified workout tracking application that enables users to start recording workouts upon opening, simpler interface, basic analytics and routine creation. Users will not have to worry about account creation or learning advanced features, which can distract from exercise. This product is not a full-scale replacement to existing fitness trackers, but a lightweight alternative tailored to casual users that value simplicity and navigation. Users can also customize their routine and sequence of exercises, weights, and sets. Simplifying navigation and learning curve will help users maintain consistent habits, reduce distractions during exercise, and track progress.
 
 ## End User Profile
+- Casual exercisers who work out a few times per week, not athletes or fitness enthusiasts.
+- Tracks workout for personal motivation and records exercise, not competition
+- Prefers simplified tools over feature-loaded apps
+
+Capabilities:
+- Comfortable using smartphones and mobile apsp
+- Able to input simple workout data (exercise name, sets, reps, weight/settings)
+- Customize routines or build workout from exercises
+
+Deficiencies
+- Overwhelmed or distracted by unfamiliar complex interfaces, advanced fitness metrics, etc.
+- Annoyed by subscriptions/paywalls, advertisements, cluttered UI, unnecessary features
+- Don't want to manage passwords, profiles, or share personal data
+
+Why:
+- Casual users don't have same goals or needs as athletes
+- Users prioritize workout itself, not advanced metrics or analysis
+- Users want immediate usability, minimal onboarding steps
+
+What they need 
+- Lightweight no-account workout tracker
+- Minimal setup and onboarding to record workouts
+- Clean interface with essential insights
+- Basic routine creation and workout logging
+
 Write end user profile here (1-2 paragraphs) - Description of what our primary end user "looks like", capabilities, deficiencies, and reasoning.
-.
+
 # Assignment 1: Problem statement and EUP (Due Friday, 20 Feb)
-### 1. Problem Statement - Ready for review
+### 1. Problem Statement - Done
  
-### 2. End User Profile
-- Age Range: 18+
-- Capabilities: Expected to be able to understand instructions and app features.
-- Deficiencies: Inconsistent Habits, Lack of Motivation, Limited Technical Skills.
-- Demographic: Casual Gym Goers (Works out 2-3 times a week)
-- (insert other user parameters and categories
+### 2. End User Profile - In progress
 
 # Assignment 2: Initial User Stories / Product Core (Due Monday, 23 Feb)
 ### 1. Quantified Value Proposition
