@@ -1,43 +1,35 @@
 ## Problem Statement (Project Overview)
-Many people who exercise casually use mobile apps to track their workouts, but most existing fitness apps are designed for athletes and have complex interfaces and metrics. These apps often require account creation, and many features are locked behind paywalls or subscriptions, which is unnecessary for casual users. As a result, casual users struggle to maintain consistent habits, limiting their ability to track progress or stay motivated.
+People who exercise often utilize mobile apps to track their workouts, but most existing fitness apps are either designed to promote fitness gurus’ products, have complex interfaces, or hide features behind paywalls. As a result, users struggle to maintain consistent habits and experience limitations in their ability to track progress and stay motivated.
 
-Most workout-tracking apps require extensive manual data entry, multi-step navigation, or advanced metrics and features that casual users are not familiar with. Furthermore, these apps usually require account creation and often paid subscriptions. As a result, this requires users to share personal information, manage a password, sign up for subscriptions, which we get enough of in digital life. Casual users simply want to record their exercises, weights, sets but find these apps cluttered and time-consuming to figure out. This leads to inconsistent usage, distraction from workouts, frustration, etc. and results in many users abandoning tracking altogether. 
+Many workout tracking applications require mandatory account creation, have time-consuming data entry processes, and include an overwhelming amount of promotional content that can interrupt the flow of exercise and make tracking workouts tedious. These characteristics create obstacles for users who simply want to record exercises, sets, and weights efficiently, ultimately shifting focus away from the exercise process. Over time, these obstacles can discourage consistency and lead users to abandon progress tracking altogether.
 
-This project will focus on creating a simplified workout tracking application that enables users to start recording workouts upon opening, simpler interface, basic analytics and routine creation. Users will not have to worry about account creation or learning advanced features, which can distract from exercise. This product is not a full-scale replacement to existing fitness trackers, but a lightweight alternative tailored to casual users that value simplicity and navigation. Users can also customize their routine and sequence of exercises, weights, and sets. Simplifying navigation and learning curve will help users maintain consistent habits, reduce distractions during exercise, and track progress.
+This project aims to address this issue by providing a lightweight workout tracking application for independent fitness participants of all experience levels who prefer a simplified workout logging experience. Users will be able to log workouts immediately upon opening the application, without mandatory account creation or unnecessary navigation steps. By prioritizing immediacy and simplicity, the application seeks to support consistent habits, reduce distractions during exercise, and allow users to effectively monitor their progress. 
 
 ## End User Profile
-- Casual exercisers who work out a few times per week, not athletes or fitness enthusiasts.
-- Tracks workout for personal motivation and records exercise, not competition
+### Who they Are
+- Independent exercisers who work out a few times per week, and would like to track progress in terms of volume and intensity.
+- Tracks workout to maximize progress and maintain motivation
 - Prefers simplified tools over feature-loaded apps
-
-Capabilities:
-- Comfortable using smartphones and mobile apsp
+### Capabilities
+- Comfortable using smartphones and mobile apps
 - Able to input simple workout data (exercise name, sets, reps, weight/settings)
 - Customize routines or build workout from exercises
-
-Deficiencies
-- Overwhelmed or distracted by unfamiliar complex interfaces, advanced fitness metrics, etc.
-- Annoyed by subscriptions/paywalls, advertisements, cluttered UI, unnecessary features
-- Don't want to manage passwords, profiles, or share personal data
-
-Why:
-- Casual users don't have same goals or needs as athletes
-- Users prioritize workout itself, not advanced metrics or analysis
-- Users want immediate usability, minimal onboarding steps
-
-What they need 
-- Lightweight no-account workout tracker
-- Minimal setup and onboarding to record workouts
+### Deficiencies
+- Overwhelmed or distracted by complex navigational steps.
+- Frustrated by subscriptions/paywalls, advertisements, cluttered UI, unnecessary features
+- Doesn't want to manage passwords, profiles, or share personal data
+### Reasoning
+- Users prioritize the workout itself, and do not want to spend excessive amounts of time looking at their phone.
+- Users want immediate usability, minimal on-boarding steps.
+- Users want to design their workouts, not be limited to an influencer’s programs.
+### What they need
+- Lightweight workout tracker
+- Minimal setup and on-boarding to record workouts
 - Clean interface with essential insights
 - Basic routine creation and workout logging
 
-Write end user profile here (1-2 paragraphs) - Description of what our primary end user "looks like", capabilities, deficiencies, and reasoning.
-
-# Assignment 1: Problem statement and EUP (Due Friday, 20 Feb)
-### 1. Problem Statement - Done
- 
-### 2. End User Profile - In progress
-
+----------------------
+**Below is outline of wiki tasks to work on:**
 # Assignment 2: Initial User Stories / Product Core (Due Monday, 23 Feb)
 ### 1. Quantified Value Proposition
 - Value Description: Opening app takes user directly to app, no subscriptions, no account creation
@@ -46,7 +38,7 @@ Write end user profile here (1-2 paragraphs) - Description of what our primary e
 ### 2. Product Core
 - Single thing your project will do better than other projects
 
-### 3. User Stories
+### 3. User Stories - In Progress
 - Create new page called "User Stories"
 - 6 independent stories
 - Check Canvas for formatting
