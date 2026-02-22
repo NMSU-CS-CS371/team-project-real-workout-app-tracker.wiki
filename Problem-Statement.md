@@ -28,10 +28,17 @@ This project aims to address this issue by providing a lightweight workout track
 - Clean interface with essential insights
 - Basic routine creation and workout logging
 
+## Quantified Value Proposition
+Our workout tracking app is lightweight and ad-free, requiring no accounts or subscriptions to start logging exercises. Lets users focus on workouts with a clean, minimalistic interface and no onboarding.
+
+## Product Core
+- Immediate usability - no unnecessary interruptions such as accounts, paywalls, subscriptions, or advertisements.
+- Lightweight - Essential features, clean UI and avoids distracting advanced features, reduced navigation .
+
 ----------------------
 **Below is outline of wiki tasks to work on:**
 # Assignment 2: Initial User Stories / Product Core (Due Monday, 23 Feb)
-### 1. Quantified Value Proposition
+### 1. Quantified Value Proposition - In Progress
 - Value Description: Opening app takes user directly to app, no subscriptions, no account creation
 - Brief description of value our project will create for customer
 
@@ -42,5 +49,3 @@ This project aims to address this issue by providing a lightweight workout track
 - Create new page called "User Stories"
 - 6 independent stories
 - Check Canvas for formatting
-
-linking pages to home page
