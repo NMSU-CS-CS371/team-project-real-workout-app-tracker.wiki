@@ -56,7 +56,7 @@ Acceptance Test:
 
 Story: As an independent trainer, I want to track my rest periods so that I can maintain proper pace during my workouts.
 
-Elaboration: 
+Elaboration: Users should be presented with a rest timer that can be started, paused, and reset between sets. Rest periods exercise should be customizable by exercise when editing routine information.
 
 Constraints:
 
@@ -66,7 +66,7 @@ Acceptance Test:
 
 ### **6: Review Exercise History**
 
-Story: As an independent trainer, I want to my workout history by day so that I can make determinations about consistency and track past performance.
+Story: As an independent trainer, I want to view the workout history of each day so that I can make determinations about my consistency and track past performance.
 
 Elaboration:
 
