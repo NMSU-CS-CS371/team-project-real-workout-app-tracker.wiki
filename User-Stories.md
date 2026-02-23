@@ -1,28 +1,31 @@
 # Initial Draft
 
-**1: Build/Save Routines**
+### **1: Build/Save Routines**
 
 Story: As an independent trainer, I want to create and save workout routines so that I can reuse them in the future.
 
+Elaboration:
+
 Constraints:
 
 Effort Estimation:
 
 Acceptance Test:
 
-Effort Estimation:
 
-**2: Routine Analysis and Recovery Suggestions**
+### **2: Routine Analysis and Recovery Suggestions**
 
 Story: As an independent trainer, I want personalized workout and recovery suggestions so I avoid over-training.
 
+Elaboration:
+
 Constraints:
 
 Effort Estimation:
 
 Acceptance Test:
 
-**3: Social Media Post Template**
+### **3: Social Media Post Template**
 
 Story: As a fitness influencer, I want to generate images using templates so I can share my workouts and achievements in a way that fits my style.
 
@@ -35,17 +38,17 @@ Effort Estimation:
 Acceptance Test:
 
 
-**4: Create Multiple Profiles**
+### **4: Create Multiple Profiles**
 
 Story: As a personal trainer, I want to create multiple user profiles so that I can track each of my clients workouts and progress.
+
+Elaboration:
 
 Constraints:
 
 Effort Estimation:
 
 Acceptance Test:
-
-
 
 
 # Requirements
