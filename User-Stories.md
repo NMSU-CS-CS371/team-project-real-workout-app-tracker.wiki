@@ -52,9 +52,9 @@ Effort Estimation:
 
 Acceptance Test:
 
-### **5: Time Rest Periods**
+### **5: Track Rest Periods**
 
-Story: As an independent trainer, I want to time my rest periods so that I can maintain proper pace during my workouts.
+Story: As an independent trainer, I want to track my rest periods so that I can maintain proper pace during my workouts.
 
 Elaboration: Users should be able to 
 
