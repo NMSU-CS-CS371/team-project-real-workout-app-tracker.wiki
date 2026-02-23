@@ -19,7 +19,7 @@ Acceptance Test: Create a set of exercises, and save them as part of a demo rout
 
 Story: As an independent trainer, I want personalized workout and recovery suggestions so I avoid over-training.
 
-Elaboration:
+Elaboration: Users should be able to view information related to recent workouts, such as volume, intensity, and body parts worked. The application should use this data to notify the user of potential over-training, as well as recommend rest periods. 
 
 Constraints:
 
@@ -44,7 +44,7 @@ Acceptance Test:
 
 Story: As a personal trainer, I want to create multiple user profiles so that I can track each of my clients workouts and progress.
 
-Elaboration:
+Elaboration: Users should be able to create profiles for different individuals. Each profile will store routines, workout history, and progress independently.
 
 Constraints:
 
@@ -56,13 +56,26 @@ Acceptance Test:
 
 Story: As an independent trainer, I want to track my rest periods so that I can maintain proper pace during my workouts.
 
-Elaboration: Users should be able to 
+Elaboration: 
 
 Constraints:
 
 Effort Estimation:
 
 Acceptance Test:
+
+### **6: Review Exercise History**
+
+Story: As an independent trainer, I want to my workout history by day so that I can make determinations about consistency and track past performance.
+
+Elaboration:
+
+Constraints:
+
+Effort Estimation:
+
+Acceptance Test:
+
 
 
 # Requirements
