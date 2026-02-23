@@ -68,7 +68,7 @@ Acceptance Test:
 
 Story: As an independent trainer, I want to view the workout history of each day so that I can make determinations about my consistency and track past performance.
 
-Elaboration:
+Elaboration: Users should be able to access about each day that they recorded exercise data for. The application should display this data in a way that allows the user to view a detailed history of their workout from that day.
 
 Constraints:
 
