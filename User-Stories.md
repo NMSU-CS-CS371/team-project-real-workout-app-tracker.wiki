@@ -1,82 +1,94 @@
-# Initial Draft
+## **1: Build/Save Routines**
+**Story:** As an independent trainer, I want to create and save workout routines so that I can reuse them in the future.
 
-### **1: Build/Save Routines**
+**Elaboration:** Users should be able to create, name, and save and update workout routines that include various exercises.
 
-Story: As an independent trainer, I want to create and save workout routines so that I can reuse them in the future.
+**Constraints:**
+* All data is stored locally
+* Must support editing without corrupting existing routines
+* Can handle multiple saved routines without performance issues
+* No internet connection required
 
-Elaboration: Users should be able to create, name, and save and update workout routines that include various exercises.
+**Effort Estimation:** 21
 
-Constraints:
+**Acceptance Test:** Create a routine "Upper Body Day", add 3 exercises and save them. Return to Saved Routines page, open "Upper Body Day", and ensure all exercises are saved with accurate customization values. Add a new exercise and edit values of an existing one, and ensure rest of routine remains unchanged. Create a second routine "Lower Body Day" and add 3 exercises, and ensure "Upper Body Day" remains unchanged. Finally, close and restart app and make sure routines are saved.
 
-* All data must be stored locally
+## **2: Routine Analysis and Recovery Suggestions**
 
-Effort Estimation:
+**Story:** As an independent trainer, I want personalized workout and recovery suggestions so I avoid over-training.
 
-Acceptance Test: Create a set of exercises, and save them as part of a demo routine. Navigate away from this part of the interface, return, and open the routine again. Verify that the data is still present. 
+**Elaboration:** Users should be able to view information related to recent workouts, such as volume, intensity, and body parts worked. The application should use this data to notify the user of potential over-training, as well as recommend rest periods. 
 
+**Constraints:**
+* Must rely on only locally stored workout data
+* No medical claims
+* Should analyze at least past 7-14 days
+* Doesn't block user from training -- advisory only
+* **Effort Estimation:** 34
 
-### **2: Routine Analysis and Recovery Suggestions**
+**Acceptance Test:** Log high-volume workouts 3 days in a row, and app cumulates cumulative volume. Navigate to Insights Page, ensure app displays total volume, muscle group frequency, and suggestion to consider 48-hour recovery. 
 
-Story: As an independent trainer, I want personalized workout and recovery suggestions so I avoid over-training.
+## **3: Social Media Post Template**
 
-Elaboration: Users should be able to view information related to recent workouts, such as volume, intensity, and body parts worked. The application should use this data to notify the user of potential over-training, as well as recommend rest periods. 
+**Story:** As a fitness influencer, I want to generate images using templates so I can share my workouts and achievements in a way that fits my style.
 
-Constraints:
+**Elaboration:** Users should be able to generate tables or images using templates that display various metrics such as volume/intensity changes, completed exercises, and personal milestones.
 
-Effort Estimation:
+**Constraints:**
+* Images are locally generated
+* Export resolution is 1080x1080 minimum
+* Doesn't distort metric data
+* Templates must dynamically scale for long exercise names
 
-Acceptance Test:
+**Effort Estimation:** 34
 
-### **3: Social Media Post Template**
+**Acceptance Test:** Select a template, app autofills analytics like total volume, exercises completed, personal records, etc. Select accent color and perform an export - app exports png file and image displays correct metrics and formatting. 
 
-Story: As a fitness influencer, I want to generate images using templates so I can share my workouts and achievements in a way that fits my style.
+## **4: Create Multiple Profiles**
 
-Elaboration: Users should be able to generate images using templates that display various metrics such as volume/intensity changes, completed exercises, and personal milestones.
+**Story:** As a personal trainer, I want to create multiple user profiles so that I can track each of my clients workouts and progress.
 
-Constraints:
+**Elaboration:** Users should be able to create profiles for different individuals. Each profile will store routines, workout history, and progress independently.
 
-Effort Estimation:
+**Constraints:**
+* Profiles must be isolated
+* Switching profiles must refresh data
+* Minimum support: 5 profiles
+* No cross-profile data leakage
 
-Acceptance Test:
+**Effort Estimation:** 21
 
+**Acceptance Test:** Create 2 profiles with routines "Leg Day" and "Arm Day" and switch to each profile. Confirm the other profile's routine does not
+appear for each profile. 
 
-### **4: Create Multiple Profiles**
+## **5: Track Rest Periods**
+**Story:** As an independent trainer, I want to track my rest periods so that I can maintain proper pace during my workouts.
 
-Story: As a personal trainer, I want to create multiple user profiles so that I can track each of my clients workouts and progress.
+**Elaboration:** Users should be presented with a rest timer that can be started, paused, and reset between sets. Rest periods exercise should be customizable by exercise when editing routine information.
 
-Elaboration: Users should be able to create profiles for different individuals. Each profile will store routines, workout history, and progress independently.
+**Constraints:**
+* Timer must continue running if user navigates within and outside app.
+* Default rest duration is customizable per exercise
+* Audio alert, notification, etc is configurable
 
-Constraints:
+**Effort Estimation:** 13
+**Acceptance Test:** Open a routine and start an exercise within that routine and log a set, starting rest timer. Navigate outside app and back and ensure timer continues. At 0 seconds, alert triggers and visual notification appears. User can start next set or exercise.
 
-Effort Estimation:
+## **6: Review Exercise History**
 
-Acceptance Test:
+**Story:** As an independent trainer, I want to view the workout history of each day so that I can make determinations about my consistency and track past performance.
 
-### **5: Track Rest Periods**
+**Elaboration:** Users should be able to access about each day that they recorded exercise data for. The application should display this data in a way that allows the user to view a detailed history of their workout from that day.
 
-Story: As an independent trainer, I want to track my rest periods so that I can maintain proper pace during my workouts.
+**Constraints:**
+* Must load quickly with X amount of data
+* History must be chronologically accurate
+* Data must not be editable retroactively without confirmation
+* Must support filtering by exercise or muscle group
 
-Elaboration: Users should be presented with a rest timer that can be started, paused, and reset between sets. Rest periods exercise should be customizable by exercise when editing routine information.
+**Effort Estimation:** 34
 
-Constraints:
-
-Effort Estimation:
-
-Acceptance Test:
-
-### **6: Review Exercise History**
-
-Story: As an independent trainer, I want to view the workout history of each day so that I can make determinations about my consistency and track past performance.
-
-Elaboration: Users should be able to access about each day that they recorded exercise data for. The application should display this data in a way that allows the user to view a detailed history of their workout from that day.
-
-Constraints:
-
-Effort Estimation:
-
-Acceptance Test:
-
-
+**Acceptance Test:** Log workouts on 3 separate days and navigate to history page. Confirm that the calendar shows those days as marked or in list by date. Open a marked date, and show that logged workout including sets, rep, weight is vissible, and total volume. Perform a search filtering by a muscle category and app shows relevant entries.
 
 # Requirements
 Refine and adjust them to requirements on this page. All 6 or more stories must be independent. [https://nmsu.instructure.com/courses/1730298/pages/user-stories](https://nmsu.instructure.com/courses/1730298/pages/user-stories)
