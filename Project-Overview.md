@@ -32,20 +32,4 @@ This project aims to address this issue by providing a lightweight workout track
 Our workout tracking app is lightweight and ad-free, requiring no accounts or subscriptions to start logging exercises. Lets users focus on workouts with a clean, minimalistic interface and no onboarding.
 
 ## Product Core
-- Immediate usability - no unnecessary interruptions such as accounts, paywalls, subscriptions, or advertisements.
-- Lightweight - Essential features, clean UI and avoids distracting advanced features, reduced navigation .
-
-----------------------
-**Below is outline of wiki tasks to work on:**
-# Assignment 2: Initial User Stories / Product Core (Due Monday, 23 Feb)
-### 1. Quantified Value Proposition - In Progress
-- Value Description: Opening app takes user directly to app, no subscriptions, no account creation
-- Brief description of value our project will create for customer
-
-### 2. Product Core
-- Single thing your project will do better than other projects
-
-### 3. User Stories - In Progress
-- Create new page called "User Stories"
-- 6 independent stories
-- Check Canvas for formatting
+A simple app that makes it easy to build and save workout routines, giving users full control over exercises, order, and structure without unnecessary complexity. The routine system is designed so that the user focuses on building, customizing, and reusing their personalized workout routine. Everything runs locally and offline - no accounts, syncing, or internet required, allowing users to focus on their routine, making it easy to access and repeat. 
