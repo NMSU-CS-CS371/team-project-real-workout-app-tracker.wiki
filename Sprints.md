@@ -25,7 +25,7 @@ Due Wednesday, 4 March
 Demo: Wednesday, 4 March
 
 ## Sprint 2
-**Dates:** 25 February to 4 March 2026
+**Dates:** 5 to 25 March 2026
 
 **Goals:** 
 
@@ -42,7 +42,7 @@ Demo: Wednesday, 4 March
 Demo: Wednesday, 25 March
 
 ## Sprint 3
-**Dates:** 25 February to 4 March 2026
+**Dates:** 26 March to 8 April 2026
 
 **Goals:** 
 
@@ -59,7 +59,7 @@ Demo: Wednesday, 25 March
 Demo: Wednesday, 8 April
 
 ## Sprint 4
-**Dates:** 25 February to 4 March 2026
+**Dates:** 9 to 22 April 2026
 
 **Goals:** 
 
@@ -76,7 +76,7 @@ Demo: Wednesday, 8 April
 Demo: Wednesday, 22 April
 
 ## Sprint 5
-**Dates:** 25 February to 4 March 2026
+**Dates:** 23 April to 6 May 2026
 
 **Goals:** 
 
