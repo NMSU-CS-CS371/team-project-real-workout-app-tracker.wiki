@@ -10,11 +10,17 @@ Due Wednesday, 4 March
 ## Sprint 1
 **Dates:** 25 February to 4 March 2026
 
-**Goals:** 
+**Goals:** For Sprint 1, the purpose is to implement foundational components of the workout tracking app to create and store routines, exercises, and logging workouts/profiles.
+- *Exercise Definition*: Implement Exercise class to define an exercise for menu
+- *Routine Structure*: Implement WorkoutRoutine and RoutineEntry classes to represent workout routines and exercises in that routine.
+- *Data Persistence*: Implement basic save/load functionality for exercises, routines, logs, and profiles using JSON files.
+- *Exercise Logging*: Start structure for exercise logging including date/time tracking
+- *Profile Setup*: Create simple Profile class for users
+- *Unit Tests*: Write JUnit tests for each class to validate object creation, getters/setters, and file input/output.
 
-**Scrum Master:** 
+**Scrum Master:** Rodrick
 
-**Technical Lead:** 
+**Technical Lead:** Mason
 
 **Sprint Velocity:** 
 
