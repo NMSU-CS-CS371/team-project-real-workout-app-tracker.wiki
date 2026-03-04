@@ -1,11 +1,3 @@
-# Functionality Schedule Assignment
-https://nmsu.instructure.com/courses/1730298/assignments/19312164
-
-Due Wednesday, 4 March
-- Fill out sprint goals for each sprint
-- Features we plan to implement / what we hope to accomplish before each sprint
-- Focus on backbone / internal system development that can help user stories down the road.
-
 # Sprint Documentation
 ## Sprint 1
 **Dates:** 25 February to 4 March 2026
@@ -18,15 +10,19 @@ Due Wednesday, 4 March
 - *Profile Setup*: Create simple Profile class for users
 - *Unit Tests*: Write JUnit tests for each class to validate object creation, getters/setters, and file input/output.
 
-**Scrum Master:** Rodrick
+**Scrum Master:** Mason
 
-**Technical Lead:** Mason
+**Technical Lead:** Austin
 
-**Sprint Velocity:** 
+**Sprint Velocity:** 8 - Attempted implementing user story 1 which was originally 21. Some progress but not working routine builder/saving. 
 
-**Team Performance:** 
+**Team Performance:**
+- **Mason (40%):** Contributed wiki documentation and set up pages, one idea idea for exercise/routine classes.
+- **Rodrick (30%):** Contributed user stories, persistence and calendar attempts.
+- **Austin (30%):** Produced simplified demo code for demo for Sprint 1
 
-**Reflection:** 
+**Reflection:**
+Planning was poor and we had no clear idea of exact classes, features, or infrastructure to implement. Implementation was initially confusing and took multiple refactoring attempts and fixing numerous errors to reach working product. Team was divided on code implementation between complex hard-to-read and simplified bare-bones on Exercise/Routine/Persistence classes. Led to inefficient future-proofing and would lead to lots of refactoring and troubleshooting instead of implementing unresolved issues. 
 
 Demo: Wednesday, 4 March
 
