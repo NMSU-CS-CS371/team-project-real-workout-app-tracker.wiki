@@ -29,7 +29,7 @@ Demo: Wednesday, 4 March
 ## Sprint 2
 **Dates:** 5 to 25 March 2026
 
-**Goals:** 
+**Goals:** Implement persistence - successfully save/load routine/exercise/profile date to files. Built-in exercises library Implement profiles and storage system. Test classes to cover each part. Workout logging within profile (future). Primitive UI with basic navigation.
 
 **Scrum Master:** 
 
@@ -46,7 +46,7 @@ Demo: Wednesday, 25 March
 ## Sprint 3
 **Dates:** 26 March to 8 April 2026
 
-**Goals:** 
+**Goals:** Workout history management. User interface design - basic.
 
 **Scrum Master:** 
 
@@ -63,7 +63,7 @@ Demo: Wednesday, 8 April
 ## Sprint 4
 **Dates:** 9 to 22 April 2026
 
-**Goals:** 
+**Goals:** Main user interface development, data export features, graphical representation.
 
 **Scrum Master:** 
 
@@ -80,7 +80,7 @@ Demo: Wednesday, 22 April
 ## Sprint 5
 **Dates:** 23 April to 6 May 2026
 
-**Goals:** 
+**Goals:** Additional features (to be determined), anything unfinished from previous sprints, prepare for deployment as executable, installable application.
 
 **Scrum Master:** 
 
