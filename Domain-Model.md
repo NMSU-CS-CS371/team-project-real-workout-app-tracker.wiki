@@ -1,1 +1,1 @@
-<img width="1070" height="948" alt="2026-03-13 CSCI 3710 Workout Tracker Domain Model" src="https://github.com/user-attachments/assets/1c978d15-7e27-47c8-bf91-6b584563db15" />
+<img width="1058" height="968" alt="image" src="https://github.com/user-attachments/assets/b92bcb28-48f5-45dd-a7cd-50aa3fb0c234" />
