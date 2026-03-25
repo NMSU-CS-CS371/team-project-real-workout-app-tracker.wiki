@@ -1,10 +1,17 @@
-Nonfunctional requirements as per wiki requirements.
-1. Hardware and external software requirements: what kind of hardware, operating system, and other software does your product require to run? Be realistic, if your product does not need a high-performance gaming PC, do not say that it does.
+## System Requirements ##
+- **Operating System:** Application can run on Windows, Linux or any operating system that supports Java. 
+- **External Software:** Java Runtime Environment (JRE) Version 8 - latest update - that can run executable JAR files. 
+- **Hardware:** Standard personal computer (laptop or desktop) to run.
 
-2. Security: describe what level of security your product needs and describe particular information it might have that is sensitive; describe what kind of potential access points exist in your product that someone might use to hack it (e.g., does it receive network communication?).
+## Security ##
+- **Sensitive Information:** User data including name, height, weight, and workout history / habits as logged by the user. 
+- **Access Points:** This software runs locally on personal computer as desktop app, no network communication. JSON files of user data/workout history can be opened and read inside text editing program.
 
-3. Performance: describe reasonable user expectations of performance for your product.
+## Performance ##
+Workout tracker should load quickly, and UI interactions should respond quickly, minimal lag or delay. Saving / loading data also should be done quickly and avoid runtime issues.
 
-4. Usability: describe the levels of usability of your system, and relate these to your end user profile. Are there basic and advanced modes or capabilities that need well-separated in your user interface?
+## Usability ##
+Our system has moderately advanced usability - one main level of usability in UI.
 
-5. Reliability: describe where and to what level your system needs to be reliable.
+## Reliability ##
+Our system needs to reliably load and save data to/from files, and isolate each profile's data.
