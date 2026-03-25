@@ -4,7 +4,7 @@ A lightweight java-based workout tracking program where users can build and save
 # Team Members
 - Austin V-M.
 - Mason K.
-- Rodrick O.
+- Roderick O.
 
 # Links
 - [Project Wiki Requirements (Canvas)](https://nmsu.instructure.com/courses/1730298/pages/cs3710-project-wiki-requirements)
