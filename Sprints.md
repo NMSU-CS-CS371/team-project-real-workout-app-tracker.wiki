@@ -14,11 +14,11 @@
 
 **Technical Lead:** Austin
 
-**Sprint Velocity:** 8 - Attempted implementing user story 1, which was originally 21. Partially built routine builder/saving. 
+**Sprint Velocity:** 8 Issues Completed - Attempted implementing user story 1, which was originally 21. Partially built routine builder/saving. 
 
 **Team Performance:**
 - **Mason (40%):** Contributed wiki documentation and set up pages, one idea for exercise/routine classes.
-- **Rodrick (30%):** Contributed user stories, persistence, rudimentary exercise logging, and calendar implementation.
+- **Roderick (30%):** Contributed user stories, persistence, rudimentary exercise logging, and calendar implementation.
 - **Austin (30%):** Produced simplified demo code for Sprint 1 and refined foundational coding functions.
 
 **Reflection:**
@@ -29,24 +29,27 @@ Demo: Wednesday, 4 March
 ## Sprint 2
 **Dates:** 5 to 25 March 2026
 
-**Goals:** Implement persistence - successfully save andload routine/exercise/profile data to files. Implement profiles and a storage system. Test classes to cover each part. Workout logging within profile (possibly pushed to future sprint). Primitive UI with basic navigation. Discussion on whether to implement an exercise library or custom user-generated exercises.
+**Goals:** Implement persistence - successfully save and load routine/exercise/profile data to files. Implement profiles and a storage system. Test classes to cover each part. Workout logging within profile (possibly pushed to future sprint). Primitive UI with basic navigation. Discussion on whether to implement an exercise library or custom user-generated exercises.
 
-**Scrum Master:** 
+**Scrum Master:** Roderick
 
-**Technical Lead:** 
+**Technical Lead:** Austin
 
-**Sprint Velocity:** 
+**Sprint Velocity:** 7 Issues Completed -- Issue #13 Pushed into Sprint 3 due to complexity.
 
 **Team Performance:** 
+- **Roderick (40%):** Contributed calendar refactoring, Domain Model information, primitive make-up of Recovery Suggestions, creation of issues, and overall provided group direction.
+- **Austin (30%):** Contributed Persistence Services, Storage System, created workout file.
+- **Mason (30%):** Contributed pictorial Domain Model, user profile, requirements documentation, and carry-over issues from Sprint 1.
 
-**Reflection:** 
+**Reflection:** This sprint performed better than Sprint 1 in issue completion and group execution. The team held a clear vision of the goals and details beyond each issue created. Throughout the process, the group maintained clear and concise communication with clearly defined roles for each member. Despite utilizing branches for our progress, the team successfully merged each portion together seamlessly. A key determinant in our performance is our communication and assuming group roles. Ultimately, the team managed to produce a working demo for this sprint.
 
 Demo: Wednesday, 25 March
 
 ## Sprint 3
 **Dates:** 26 March to 8 April 2026
 
-**Goals:** Workout history management. User interface design - basic. Suggested recovery times post-workout for muscle groups.
+**Goals:** User interface design - basic. Suggested recovery times post-workout for muscle groups. Persistence refactoring to accommodate the profile system. 
 
 **Scrum Master:** 
 
