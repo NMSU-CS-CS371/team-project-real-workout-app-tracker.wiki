@@ -4,7 +4,7 @@ The software diagram is an overview of our implemented classes and code interact
 - **Service Layer (Logic)**
 - **Model Layer (Objects)**
 
-# Presentation Layer
+## Presentation Layer
 This section contains all of the JavaFX Controllers and entry points.
 
 **Classes:**
@@ -18,7 +18,7 @@ This section contains all of the JavaFX Controllers and entry points.
 - RoutineEditorController handles routine editing logic
 - Controllers depend on the service classes and do not directly interact with Models
 
-# Service Layer
+## Service Layer
 The core logic ties the system together.
 
 **Classes:**
@@ -37,7 +37,7 @@ The core logic ties the system together.
 - Services depend on Model Classes
 - DataStorage<T> is used across all services
 
-# Model Layer
+## Model Layer
 Core data structures of the application
 
 **Classes:**
@@ -64,4 +64,5 @@ Core data structures of the application
 - Services manipulate model objects
 - Composition Relationships include Routine -> Exercise, Workout -> ExerciseInstance, and CalendarEvent -> Workout.
 
-[Updated Software Design_ Lucidchart.pdf](https://github.com/user-attachments/files/26495486/Updated.Software.Design_.Lucidchart.pdf)
+
+<img width="2000" height="1545" alt="Updated Software Design_ Lucidchart pdf" src="https://github.com/user-attachments/assets/6f4e5b49-f495-487a-9e18-06ec5eb473fc" />
