@@ -1,7 +1,67 @@
-This page will contain a description of your software design.
+# System Overview
+The software diagram is an overview of our implemented classes and code interactions thus far, becoming a foundational blueprint towards creating a workout app tracker that enables users to manage exercise libraries, build and edit workout routines, track completed workouts via a calendar, and receive recovery suggestions. The system follows a layered architecture that is separated into:
+- **Presentation Layer (User Interface)**
+- **Service Layer (Logic)**
+- **Model Layer (Objects)**
 
-It must include a UML class diagram of your system design (uploaded as an image file and then embedded in the page). This is very different from your domain model, and should be the actual classes in your code (and intended ones not yet implemented) and their relationships (inheritance, aggregation/composition, and association). Any place in your code where an object of one class holds a reference to an object of another class (and probably uses it), you should have some connection between the classes in your UML diagram.
+# Presentation Layer
+This section contains all of the JavaFX Controllers and entry points.
 
-It is not enough to just have a diagram; the diagram must be explained. So, this page must also include a description of the class-level design of your system: what are the major classes and what are their objects' responsibilities, are they singleton classes, etc. Your document should also discuss control issues, e.g.: Are you using threading? Is there external communication that affects control? Think of it this way: if you were just hiring on to the project starting at this iteration, what would YOU want to be able to read about the system so that you can understand it and start contributing? The good design document will be exactly that (and will get graded highly!).
+**Classes:**
+- Main
+- MainController
+- RoutineEditorController
 
-(Project wiki requirements on Canvas)
+**Relationships & Highlights:**
+- Main is the application entry point (start() method)
+- MainController acts as the coordinator
+- RoutineEditorController handles routine editing logic
+- Controllers depend on the service classes and do not directly interact with Models
+
+# Service Layer
+The core logic ties the system together.
+
+**Classes:**
+- ExerciseService
+- RoutineService
+- CalendarService
+- ProfileService
+- DataStorage<T>
+- LocalDateTimeAdapter
+
+**Relationships & Highlights:**
+- Each service maintains an in-memory collection and uses DataStorage<T> for persistence
+- DataStorage is a generic abstraction for JSON read/write
+- LocalDateTimeAdapter supports serialization of date and time objects
+- Services use DataStorage
+- Services depend on Model Classes
+- DataStorage<T> is used across all services
+
+# Model Layer
+Core data structures of the application
+
+**Classes:**
+- Exercise
+- ExerciseType
+- ExerciseInstance
+- Routine
+- Workout
+- CalendarEvent
+- RecoverySuggestion
+- Profile
+
+**Relationships & Highlights:**
+- Models are plain data objects
+- Routine contains Exercise
+- Workout contains ExerciseInstance
+- CalendarEvent contains Workout
+- ExerciseInstance references Exercise
+- RecoverySuggestion is stateless, pending implementation
+
+# Key Relationships
+- Controller calls service methods
+- Each service delegates persistence to DataStorage<T>
+- Services manipulate model objects
+- Composition Relationships include Routine -> Exercise, Workout -> ExerciseInstance, and CalendarEvent -> Workout.
+
+[Updated Software Design_ Lucidchart.pdf](https://github.com/user-attachments/files/26495486/Updated.Software.Design_.Lucidchart.pdf)
