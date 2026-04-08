@@ -64,5 +64,4 @@ Core data structures of the application
 - Services manipulate model objects
 - Composition Relationships include Routine -> Exercise, Workout -> ExerciseInstance, and CalendarEvent -> Workout.
 
-
-<img width="2000" height="1545" alt="Updated Software Design_ Lucidchart pdf" src="https://github.com/user-attachments/assets/6f4e5b49-f495-487a-9e18-06ec5eb473fc" />
+[Updated Software Design_ Lucidchart.pdf](https://github.com/user-attachments/files/26570698/Updated.Software.Design_.Lucidchart.pdf)
