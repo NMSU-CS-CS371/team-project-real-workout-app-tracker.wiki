@@ -1,5 +1,5 @@
 # Sprint Documentation
-## Sprint 1
+## Sprint 1 "The Foundation"
 **Dates:** 25 February to 4 March 2026
 
 **Goals:** For Sprint 1, the purpose is to implement foundational components of the workout tracking app to create and store routines, exercises, and logging workouts/profiles.
@@ -26,7 +26,7 @@ Throughout the sprint, our planning was poor, and the team lacked a clear idea o
 
 Demo: Wednesday, 4 March
 
-## Sprint 2
+## Sprint 2 "Refactoring the Foundation"
 **Dates:** 5 to 25 March 2026
 
 **Goals:** Implement persistence - successfully save and load routine/exercise/profile data to files. Implement profiles and a storage system. Test classes to cover each part. Workout logging within profile (possibly pushed to future sprint). Primitive UI with basic navigation. Discussion on whether to implement an exercise library or custom user-generated exercises.
@@ -46,27 +46,30 @@ Demo: Wednesday, 4 March
 
 Demo: Wednesday, 25 March
 
-## Sprint 3
+## Sprint 3 "Integration and Design"
 **Dates:** 26 March to 8 April 2026
 
 **Goals:** User interface design - basic. Suggested recovery times post-workout for muscle groups. Persistence refactoring to accommodate the profile system. 
 
-**Scrum Master:** 
+**Scrum Master: Roderick** 
 
-**Technical Lead:** 
+**Technical Lead: Austin** 
 
-**Sprint Velocity:** 
+**Sprint Velocity: 9 Issues Completed -- No carryover issues that weren't completed within Sprint 3.** 
 
 **Team Performance:** 
+- **Roderick (30%):** Contributed a more developed recovery suggestion code, created the Software Project Diagram, provided team coordination, and workload distribution.
+- **Austin (30%):** Contributed to refactoring the services folder, which included 5-6 files.
+- **Mason (30%):** Contributed to the creation of the User Interface code and issue creation.
 
-**Reflection:** 
+**Reflection:** This sprint performed on par with Sprint 2 in upholding the factors that contributed to its success. While communication wasn't held as frequently as before, the effectiveness was maintained to ensure clear and concise delegation of work. The workload of this sprint wasn't as heavy as the prior one, with certain areas, such as User Interface and Service refactoring, being crucially handled by individual group members. There were no flaws to speak of during this sprint, as all issues and objectives were completed without complication, while setting up room for the objectives of Sprint 4.
 
 Demo: Wednesday, 8 April
 
-## Sprint 4
+## Sprint 4 "Fast-track Developments"
 **Dates:** 9 to 22 April 2026
 
-**Goals:** Main user interface development, data export features, and graphical representation.
+**Goals:** Major user interface development (catching up with current integrated code alongside encompassing future implementations), data export features, functioning workout process, built-in rest timers, connecting the stateless recovery suggestion code, and graphical representation (recovery code and the beginning steps in making the UI itself look appealing in design).
 
 **Scrum Master:** 
 
@@ -80,10 +83,10 @@ Demo: Wednesday, 8 April
 
 Demo: Wednesday, 22 April
 
-## Sprint 5
+## Sprint 5 "Revisions and Finalization"
 **Dates:** 23 April to 6 May 2026
 
-**Goals:** Additional features (to be determined), anything unfinished from previous sprints, prepare for deployment as an executable, installable application.
+**Goals:** Additional features (to be determined), anything unfinished from previous sprints, prepare for deployment as an executable, installable application. Finish up any carryover, ensure functionality, ensure UI is met or close to on par with actually designed code, etc. Graphical presentation in making the UI look "pretty".
 
 **Scrum Master:** 
 
