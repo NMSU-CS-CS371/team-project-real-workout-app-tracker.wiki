@@ -59,8 +59,8 @@ Demo: Wednesday, 25 March
 
 **Team Performance:** 
 - **Roderick (30%):** Contributed a more developed recovery suggestion code, created the Software Project Diagram, provided team coordination, and workload distribution.
-- **Austin (30%):** Contributed to refactoring the services folder, which included 5-6 files.
-- **Mason (30%):** Contributed to the creation of the User Interface code and issue creation.
+- **Austin (35%):** Contributed to refactoring the services folder, which included 5-6 files.
+- **Mason (35%):** Contributed to the creation of the User Interface code and issue creation.
 
 **Reflection:** This sprint performed on par with Sprint 2 in upholding the factors that contributed to its success. While communication wasn't held as frequently as before, the effectiveness was maintained to ensure clear and concise delegation of work. The workload of this sprint wasn't as heavy as the prior one, with certain areas, such as User Interface and Service refactoring, being crucially handled by individual group members. There were no flaws to speak of during this sprint, as all issues and objectives were completed without complication, while setting up room for the objectives of Sprint 4.
 
