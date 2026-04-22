@@ -42,7 +42,8 @@ Demo: Wednesday, 4 March
 - **Austin (30%):** Contributed Persistence Services, Storage System, created workout file.
 - **Mason (30%):** Contributed pictorial Domain Model, user profile, requirements documentation, and carry-over issues from Sprint 1.
 
-**Reflection:** This sprint performed better than Sprint 1 in issue completion and group execution. The team held a clear vision of the goals and details beyond each issue created. Throughout the process, the group maintained clear and concise communication with clearly defined roles for each member. Despite utilizing branches for our progress, the team successfully merged each portion together seamlessly. A key determinant in our performance is our communication and assuming group roles. Ultimately, the team managed to produce a working demo for this sprint.
+**Reflection:** 
+This sprint performed better than Sprint 1 in issue completion and group execution. The team held a clear vision of the goals and details beyond each issue created. Throughout the process, the group maintained clear and concise communication with clearly defined roles for each member. Despite utilizing branches for our progress, the team successfully merged each portion together seamlessly. A key determinant in our performance is our communication and assuming group roles. Ultimately, the team managed to produce a working demo for this sprint.
 
 Demo: Wednesday, 25 March
 
@@ -62,7 +63,8 @@ Demo: Wednesday, 25 March
 - **Austin (35%):** Contributed to refactoring the services folder, which included 5-6 files.
 - **Mason (35%):** Contributed to the creation of the User Interface code and issue creation.
 
-**Reflection:** This sprint performed on par with Sprint 2 in upholding the factors that contributed to its success. While communication wasn't held as frequently as before, the effectiveness was maintained to ensure clear and concise delegation of work. The workload of this sprint wasn't as heavy as the prior one, with certain areas, such as User Interface and Service refactoring, being crucially handled by individual group members. There were no flaws to speak of during this sprint, as all issues and objectives were completed without complication, while setting up room for the objectives of Sprint 4.
+**Reflection:** 
+This sprint performed on par with Sprint 2 in upholding the factors that contributed to its success. While communication wasn't held as frequently as before, the effectiveness was maintained to ensure clear and concise delegation of work. The workload of this sprint wasn't as heavy as the prior one, with certain areas, such as User Interface and Service refactoring, being crucially handled by individual group members. There were no flaws to speak of during this sprint, as all issues and objectives were completed without complication, while setting up room for the objectives of Sprint 4.
 
 Demo: Wednesday, 8 April
 
@@ -71,15 +73,19 @@ Demo: Wednesday, 8 April
 
 **Goals:** Major user interface development (catching up with current integrated code alongside encompassing future implementations), data export features, functioning workout process, built-in rest timers, connecting the stateless recovery suggestion code, and graphical representation (recovery code and the beginning steps in making the UI itself look appealing in design).
 
-**Scrum Master:** 
+**Scrum Master: Mason** 
 
-**Technical Lead:** 
+**Technical Lead: Roderick** 
 
-**Sprint Velocity:** 
+**Sprint Velocity: 13 Issues Completed -- 1 issue will carry over into Sprint 5.** 
 
 **Team Performance:** 
+- **Roderick (40%):** Contributed to the code for backend recovery suggestions, created the Workout Service (encompasses rest timers, adjustable sets, and weights, etc), tied together recovery suggestions and calendar with Workout Service, and wiki documentation.
+- **Austin (20%):** Contributed to the foundation code for exporting and displaying metrics 
+- **Mason (40%):** Contributed to the majority of UI code, created additional pages (workout logging), code simplification, profile additions, and bug fixes
 
 **Reflection:** 
+This sprint maintained the optimal momentum of previous iterations. Comparatively, the workload of this sprint gaps any in goals and material from previous. Workload distribution, while unpreferred, falls within a 5-10% gap in terms of each team member's overall contribution this sprint. In awareness of external pressures, communication could have been the issue noted in this discrepancy of workload distribution. Despite our faults in communication, another factor is general knowledge in certain fields. By delegating one person for the user interface, a bottleneck is presented; it subtracts from the capacity of other team members and their ability to also contribute to said area. This ties to poor communication in part of the team as well. Despite the coordination challenges, the team has successfully made functional progress that has propelled the sprint towards a final design and other goals for our final iteration period.
 
 Demo: Wednesday, 22 April
 
@@ -87,6 +93,12 @@ Demo: Wednesday, 22 April
 **Dates:** 23 April to 6 May 2026
 
 **Goals:** Additional features (to be determined), anything unfinished from previous sprints, prepare for deployment as an executable, installable application. Finish up any carryover, ensure functionality, ensure UI is met or close to on par with actually designed code, etc. Graphical presentation in making the UI look "pretty".
+- **Refactor/Combine Workout History and Report View**
+- **Add Report Types** (Exercise Progress & Exercise Frequency)
+- **Modify the Workout Process** (Making the process clearer)
+- **Modify UI Appearances and Intuitive Navigation** (Homepage, graphics, etc)
+- **Recovery Suggestions** (Graphical Representation)
+- **Documentation** (Verification and Validation)
 
 **Scrum Master:** 
 
