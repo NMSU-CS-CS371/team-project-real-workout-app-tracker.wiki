@@ -26,25 +26,25 @@
 * Doesn't block user from training -- advisory only
 * **Effort Estimation:** 34
 
-**Acceptance Test:** Log high-volume workouts 3 days in a row, and app cumulates cumulative volume. Navigate to Insights Page, ensure app displays total volume, muscle group frequency, and suggestion to consider 48-hour recovery. 
+**Acceptance Test:** Log high-volume workouts 3 days in a row, and app calculates cumulative volume. Navigate to Workout History Page, ensure app displays total volume, muscle group frequency, and suggestion to consider 48-hour recovery. 
 
-## **3: Social Media Post Template (Discussion for Changes)**
+## **3: Workout Data Export **
 
-**Story:** As a fitness influencer, I want to generate images using templates so I can share my workouts and achievements in a way that fits my style.
+**Story:** As a fitness influencer, I want to generate reports or images using templates so I can share my workouts and achievements in a way that fits my style.
 
-**Elaboration:** Users should be able to generate tables or images using templates that display various metrics such as volume/intensity changes, completed exercises, and personal milestones.
+**Elaboration:** Users should be able to generate reports containing tables and data using templates (customizable options of what to export) that display various metrics such as volume/intensity changes, completed exercises, and workout history / analytics.
 
 **Constraints:**
-* Images are locally generated
-* Export resolution is 1080x1080 minimum
+* Reports are locally generated
+* Export to PDF or file that displays selected data in a legible format
 * Doesn't distort metric data
 * Templates must dynamically scale for long exercise names
 
 **Effort Estimation:** 34
 
-**Acceptance Test:** Select a template, app autofills analytics like total volume, exercises completed, personal records, etc. Select accent color and perform an export - app exports png file and image displays correct metrics and formatting. 
+**Acceptance Test:** Go to workout report page, select some export options, app generates report with analytics like total volume, exercises completed, personal records, etc. Select accent color and perform an export - app exports PDF file which displays correct metrics and formatting. 
 
-## **4: Create Multiple Profiles (In Progress)**
+## **4: Create Multiple Profiles (Implemented)**
 
 **Story:** As a personal trainer, I want to create multiple user profiles so that I can track each of my clients workouts and progress.
 
@@ -58,21 +58,20 @@
 
 **Effort Estimation:** 21
 
-**Acceptance Test:** Create 2 profiles with routines "Leg Day" and "Arm Day" and switch to each profile. Confirm the other profile's routine does not
-appear for each profile. 
+**Acceptance Test:** Create 5 separate profiles, build routines and log 1 or more workout(s) in at least 2 profiles. Switch between these profiles. Confirm each profile displays it's corresponding data upon switching. Modify a routine or log a workout in one profile, and ensure others remain unchanged.
 
-## **5: Track Rest Periods (Pending Implementation)**
+## **5: Track Rest Periods (In Progress)**
 **Story:** As an independent trainer, I want to track my rest periods so that I can maintain proper pace during my workouts.
 
-**Elaboration:** Users should be presented with a rest timer that can be started, paused, and reset between sets and exercises. Rest periods should be customizable on a per-workout basis and stored with each workout event.
+**Elaboration:** Users should be presented with a rest timer that can be started and stopped between sets and exercises. Rest periods should be customizable on a per-user basis and can be changed mid-workout.
 
 **Constraints:**
-* Timer must continue running if user navigates within and outside app.
-* Default rest duration is customizable per workout event.
-* Audio alert, notification, etc is configurable
+* Timer starts automatically upon finishing a set or exercise.
+* Default rest duration is customizable for each user.
+* Rest timer can be stopped early or duration changed mid-workout.
 
 **Effort Estimation:** 13
-**Acceptance Test:** Open a routine and start an exercise within that routine and log a set, starting rest timer. Navigate outside app and back and ensure timer continues. At 0 seconds, alert triggers and visual notification appears. User can start next set or exercise.
+**Acceptance Test:** Open a routine and start an exercise within that routine and log a set, starting rest timer. At 0 seconds, alert triggers and visual notification appears. User can start next set or exercise. Change rest timer in profile settings and do a second workout, make sure that rest timer has the new duration. Repeat the same mid-workout and on next set.
 
 ## **6: Review Workout History (In Progress)**
 
@@ -88,7 +87,4 @@ appear for each profile.
 
 **Effort Estimation:** 34
 
-**Acceptance Test:** Log workouts on 3 separate days and navigate to history page. Confirm that the calendar shows those days as marked or in list by date. Open a marked date, and show that logged workout including sets, rep, weight is vissible, and total volume. Perform a search filtering by a muscle category and app shows relevant entries.
-
-# Requirements
-Refine and adjust them to requirements on this page. All 6 or more stories must be independent. [https://nmsu.instructure.com/courses/1730298/pages/user-stories](https://nmsu.instructure.com/courses/1730298/pages/user-stories)
+**Acceptance Test:** Log workouts on 3 separate days and navigate to history page. Confirm that the calendar shows those days as marked or in list by date. Open a marked date, and show that logged workout including sets, rep, weight, and total volume is visible. Perform a search filtering by a muscle category and app shows relevant entries.
