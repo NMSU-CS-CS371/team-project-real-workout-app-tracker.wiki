@@ -28,18 +28,28 @@ We also tested invalid inputs, operations, and edge cases across the models, ens
 Figure 1: Ant output from JUnit tests showing that all 30 JUnit tests ran successfully with no failures.
 <img width="1035" height="306" alt="2026-04-27 JUnit Verification" src="https://github.com/user-attachments/assets/740be2dc-3b34-4132-872b-fc41b5d4ffea" />
 
-### Code Coverage (JaCoCo)
-
-Future report explanation to add 
-
 # Validation (Did we build right product?)
 
-# Page Requirements
+For validation, we used a user-story-driven approach. We considered the elaboration and constraints of each user story and compared our implementation against them. For each user story, we made sure our implentation has everything in the elaboration while meeting the provided constraints. Each user story also has a detailed acceptance test which we performed manual testing sessions to compare actual and expected behavior, fixing differences as they arise.
 
-Explain how you performed verification and validation activities. Mostly this will involve explaining your testing activities. Recall that verification is the idea of internal function working as intended (“Did we build the product right?"), while validation is the idea of whether the product actually meets the customer’s needs (“Did we build the right product?").
+### User Story #1: Build/Save Routines
+This is implemented through a `Routine` model, service and Routine Editor view in the user interface. To perform the acceptance test, we created routines with different types of exercises, and performed manual functionality testing. This included testing, creating new routines, editing existing ones (add, remove exercises), and renaming. Other routines remain unchanged when editing one. Lastly, persistence is successful and demonstrated by closing and restarting the app and saved routine data is loaded correctly, so acceptance criteria are met. Routines are used as a reusable template for workouts, and selected when you start workout.
 
-It would be great to refer to using JUnit on some parts of your product; if you do, explain what parts, and be sure your JUnit tests are part of your project repository (not the wiki repository). You can embed screenshots in this page if you want, of JUnit tests running.
+### User Story #2: Routine Analysis and Recovery Suggestions
+This is implemented through a `RecoverySuggestion` model, and displayed on the home view of the UI. To perform validation, we logged several high-volume workouts across two different exercise types. On the UI, it displays total recent muscle group volume, a graphical representation and percentage by type from workouts over the last 7 days. Overuse advisories are displayed if any muscle group is worked out more than 2 times in the past few days but does not stop user from exercising these groups if they wish. This meets the acceptance test criteria.
 
-It would also be great to show some JaCoCo code coverage analysis results; this is actually easier than JUnit because you don’t need to actually create any tests. If you do this, you can commit your final JaCoCo html report into your project repository, and you can embed screenshots into this p
+### User Story #3: Workout Data Export
+- Implementation in progress - 
 
-(Project Wiki Requirements)
+### User Story #4: Create Multiple User Profiles
+Our product works on a profile-based system where multiple user's workout data can be stored and works independently. The data storage service stores each profile's data files separately, and all services and UI display load/save data based on the current profile, meeting the indepndence criteria. To perform acceptance tests, we created 5 profiles, built routines and logged workouts in 2 of them. We confirmed that doing so updates data in the correct profile, and switching profiles doesn't affect other profile's data.
+
+### User Story #5: Track Rest Periods
+Rest timers are to be displayed between sets and are customizable. 
+--Implementation in progress--
+
+### User Story #6: Review Workout History
+- Implementation in progress - 
+
+### **Meeting User Needs**
+Explain how well our product meets user needs based on user stories and limitations or future improvements.
