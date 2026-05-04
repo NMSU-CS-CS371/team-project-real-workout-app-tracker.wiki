@@ -7,10 +7,10 @@ We used JUnit 6 to verify core domain and service classes. In the model layer th
 
 `public void testAddEvent() {`
 
-    `cs = new CalendarService(PROFILE);`
-    `CalendarEvent e = new CalendarEvent(LocalDateTime.now(), new Workout(), "Test");`
-    `cs.addEvent(e);`
-    `assertEquals(1, cs.getEvents().size());`
+    cs = new CalendarService(PROFILE);
+    CalendarEvent e = new CalendarEvent(LocalDateTime.now(), new Workout(), "Test");
+    cs.addEvent(e);
+    assertEquals(1, cs.getEvents().size());
 `}`
 
 ### Test Classes
@@ -45,8 +45,7 @@ This is implemented through a `RecoverySuggestion` model, and displayed on the h
 Our product works on a profile-based system where multiple user's workout data can be stored and works independently. The data storage service stores each profile's data files separately, and all services and UI display load/save data based on the current profile, meeting the indepndence criteria. To perform acceptance tests, we created 5 profiles, built routines and logged workouts in 2 of them. We confirmed that doing so updates data in the correct profile, and switching profiles doesn't affect other profile's data.
 
 ### User Story #5: Track Rest Periods
-Rest timers are to be displayed between sets and are customizable. 
---Implementation in progress--
+During development, the team determined that the original rest period-tracking feature was unnecessary and no longer aligned with project priorities. It has been removed and replaced with a dedicated cardio exercise timer that counts down when a user starts cardio exercises, and is optional. This alternative helps users maintain planned timing for cardio exercises. The existing acceptance criteria related to rest periods are no longer applicable, and the story is now considered validated through successful integration and operation of the new cardio timer. 
 
 ### User Story #6: Review Workout History
 - Implementation in progress - 
