@@ -28,7 +28,7 @@
 
 **Acceptance Test:** Log high-volume workouts 3 days in a row, and app calculates cumulative volume. Navigate to Workout History Page, ensure app displays total volume, muscle group frequency, and suggestion to consider 48-hour recovery. 
 
-## **3: Workout Data Export**
+## **3: Workout Data Export (Partially Implemented, Future Work)**
 
 **Story:** As a fitness influencer, I want to generate reports or images using templates so I can share my workouts and achievements in a way that fits my style.
 
@@ -60,7 +60,7 @@
 
 **Acceptance Test:** Create 5 separate profiles, build routines and log 1 or more workout(s) in at least 2 profiles. Switch between these profiles. Confirm each profile displays it's corresponding data upon switching. Modify a routine or log a workout in one profile, and ensure others remain unchanged.
 
-## **5: Track Rest Periods (In Progress)**
+## **5: Track Rest Periods (Not Implemented)**
 **Story:** As an independent trainer, I want to track my rest periods so that I can maintain proper pace during my workouts.
 
 **Elaboration:** Users should be presented with a rest timer that can be started and stopped between sets and exercises. Rest periods should be customizable on a per-user basis and can be changed mid-workout.
