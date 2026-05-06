@@ -83,7 +83,6 @@
 * Must load quickly with X amount of data
 * History must be chronologically accurate
 * Must support filtering by exercise or muscle group
-* Delete workout events without affecting others (say mistakes were entered).
 
 **Effort Estimation:** 34
 
