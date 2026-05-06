@@ -85,7 +85,7 @@ Demo: Wednesday, 8 April
 - **Mason (40%):** Contributed to the majority of UI code, created additional pages (workout logging), code simplification, profile additions, and bug fixes
 
 **Reflection:** 
-This sprint maintained the optimal momentum of previous iterations. Comparatively, the workload of this sprint gaps any in goals and material from previous. Workload distribution, while unpreferred, falls within a 5-10% gap in terms of each team member's overall contribution this sprint. In awareness of external pressures, communication could have been the issue noted in this discrepancy of workload distribution. Despite our faults in communication, another factor is general knowledge in certain fields. By delegating one person for the user interface, a bottleneck is presented; it subtracts from the capacity of other team members and their ability to also contribute to said area. This ties to poor communication in part of the team as well. Despite the coordination challenges, the team has successfully made functional progress that has propelled the sprint towards a final design and other goals for our final iteration period.
+This sprint maintained the optimal momentum of previous iterations. Comparatively, the workload of this sprint gaps any in goals and material from previous sprints. Workload distribution, while unpreferred, falls within a 5-10% gap in terms of each team member's overall contribution this sprint. In awareness of external pressures, communication could have been the issue noted in this discrepancy of workload distribution. Despite our faults in communication, another factor is general knowledge in certain fields. By delegating one person for the user interface, a bottleneck is presented; it subtracts from the capacity of other team members and their ability to also contribute to said area. This ties to poor communication in part of the team as well. Despite the coordination challenges, the team has successfully made functional progress that has propelled the sprint towards a final design and other goals for our final iteration period.
 
 Demo: Wednesday, 22 April
 
@@ -100,14 +100,18 @@ Demo: Wednesday, 22 April
 - **Recovery Suggestions** (Graphical Representation)
 - **Documentation** (Verification and Validation)
 
-**Scrum Master:** 
+**Scrum Master: Roderick** 
 
-**Technical Lead:** 
+**Technical Lead: Austin** 
 
-**Sprint Velocity:** 
+**Sprint Velocity: 17 Issues Completed -- no carryover** 
 
-**Team Performance:** 
+**Team Performance:**
+- **Roderick (40%):** Contributed to assisting in UI appearance set-up, created a graphical representation for recovery suggestions, finalized recovery suggestion codes, minor documentation work, and finalized software UML design.
+- **Austin (40%):** Contributed to the massive overhaul/reworks of UI, fixed bugs, revamped UI appearance, finalized export code, finalized workout history, created additional views for progress comparisons, and overall technical management
+- **Mason (20%):** Contributed to the documentation, verification, and minor test creation.
 
 **Reflection:** 
+As a finalization of our project, the project was successful in executing the necessary additions and reducing the identified bugs. With two members focusing on revamping code and additions while another handles purely documentation, progress was maintained and more thorough than prior sprints. Unresolved issues or bottlenecks were promptly resolved, culminating in a final product with strong content to present. Outside of observable progress, communication remained a poor aspect within the team. While some conflicts are a result of character, it was finally resolved towards the halfway point of sprint 5. As an ultimate overview of the project, the strongest weakness was primarily the team coordination and effective cohesion rather than the project itself. Though this provided a worthy experience of note on how to deal with all working parts in project work, from the team to the assets.
 
 Demo: Wednesday, 6 May
