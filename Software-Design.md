@@ -11,6 +11,8 @@ This section contains all of the JavaFX Controllers and entry points.
 - Main
 - MainController
 - RoutineEditorController
+- Workout Controller
+- ProfileController
 
 **Relationships & Highlights:**
 - Main is the application entry point (start() method)
@@ -28,14 +30,15 @@ The core logic ties the system together.
 - ProfileService
 - DataStorage<T>
 - LocalDateTimeAdapter
+- WorkoutService
 
 **Relationships & Highlights:**
 - Each service maintains an in-memory collection and uses DataStorage<T> for persistence
 - DataStorage is a generic abstraction for JSON read/write
 - LocalDateTimeAdapter supports serialization of date and time objects
 - Services use DataStorage
-- Services depend on Model Classes
 - DataStorage<T> is used across all services
+- Services are stateless where possible, relies on the model layer for data representation
 
 ## Model Layer
 Core data structures of the application
@@ -48,7 +51,7 @@ Core data structures of the application
 - Workout
 - CalendarEvent
 - RecoverySuggestion
-- Profile
+- Profile / User
 
 **Relationships & Highlights:**
 - Models are plain data objects
@@ -64,4 +67,4 @@ Core data structures of the application
 - Services manipulate model objects
 - Composition Relationships include Routine -> Exercise, Workout -> ExerciseInstance, and CalendarEvent -> Workout.
 
-[Updated Software Design_ Lucidchart.pdf](https://github.com/user-attachments/files/26570698/Updated.Software.Design_.Lucidchart.pdf)
+[Final UML Software Design](https://github.com/user-attachments/assets/3568eefa-b6f1-42b6-8fff-bb5611346064)
