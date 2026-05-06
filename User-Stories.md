@@ -13,7 +13,7 @@
 
 **Acceptance Test:** Create a routine "Upper Body Day", add 3 exercises and save them. Return to Saved Routines page, open "Upper Body Day", and ensure all exercises are saved with accurate customization values. Add a new exercise and edit values of an existing one, and ensure rest of routine remains unchanged. Create a second routine "Lower Body Day" and add 3 exercises, and ensure "Upper Body Day" remains unchanged. Finally, close and restart app and make sure routines are saved.
 
-## **2: Routine Analysis and Recovery Suggestions (In Progress)**
+## **2: Routine Analysis and Recovery Suggestions (In Progress - Future Work)**
 
 **Story:** As an independent trainer, I want personalized workout and recovery suggestions so I avoid over-training.
 
@@ -73,7 +73,7 @@
 **Effort Estimation:** 13
 **Acceptance Test:** Open a routine and start an exercise within that routine and log a set, starting rest timer. At 0 seconds, alert triggers and visual notification appears. User can start next set or exercise. Change rest timer in profile settings and do a second workout, make sure that rest timer has the new duration. Repeat the same mid-workout and on next set.
 
-## **6: Review Workout History (In Progress)**
+## **6: Review Workout History (Implemented)**
 
 **Story:** As an independent trainer, I want to view the workout history of each day so that I can make determinations about my consistency and track past performance.
 
@@ -82,7 +82,7 @@
 **Constraints:**
 * Must load quickly with X amount of data
 * History must be chronologically accurate
-* Must support filtering by exercise or muscle group
+* Must support filtering by exercise or muscle group (Not Implemented)
 
 **Effort Estimation:** 34
 
