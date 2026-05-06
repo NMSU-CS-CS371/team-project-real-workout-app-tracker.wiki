@@ -111,15 +111,3 @@ Demo: Wednesday, 22 April
 **Reflection:** 
 
 Demo: Wednesday, 6 May
-
-# Sprint Documentation (Wiki Requirements
-- Update this page with documentation after the demo of sprint. 
-
-### Documentation (Per Sprint)
-- Start and end date of sprint (demo dates listed)
-- Sprint Goals: Planned work accomplishment - describe what will be demonstrated for each sprint
-- Scrum Master - Team member who ensures sprint workflow rules are followed, and sprint grading rubric items are met. Responsible for check-ins and work completion.
-- Technical Lead: A team member who ensures individual work fits together technically, and every team member is working on something. Arranges meetings if technical problems arise.
-- Sprint Velocity: After the sprint is completed, add up and report the total story points completed.
-- Team performance: Describe what was contributed by each team member upon completion, and estimate the percentage of that sprint's work done by each team member (all percentages must add up to 100)
-- Reflection: Describe what went well in this sprint, and what did not go well. Describe work habits and management changes for the next sprint.
