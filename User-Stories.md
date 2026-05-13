@@ -28,7 +28,7 @@
 
 **Acceptance Test:** Log high-volume workouts 3 days in a row, and app calculates cumulative volume. Navigate to Workout History Page, ensure app displays total volume, muscle group frequency, and suggestion to consider 48-hour recovery. 
 
-## **3: Workout Data Export (Partially Implemented, Future Work)**
+## **3: Workout Data Export (Implemented)**
 
 **Story:** As a fitness influencer, I want to generate reports or images using templates so I can share my workouts and achievements in a way that fits my style.
 
