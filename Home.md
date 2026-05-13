@@ -2,7 +2,7 @@
 A lightweight java-based workout tracking program where users can build and save workout routines, track workouts, and see progress / analytics. This project is part of NMSU CSCI 3710 Software Development. 
 
 # Team Members
-- Austin V-M.
+- Austin V.
 - Mason K.
 - Roderick O.
 
