@@ -1,5 +1,5 @@
 # Project Introduction
-A lightweight java-based workout tracking program where users can build and save workout routines, track workouts, and see progress / analytics. This project is part of NMSU CSCI 3710 Software Development. 
+The Workout Tracker is a lightweight java-based workout tracking program where users can build and save workout routines, track workouts, and see progress / analytics. This project was developed as part of the NMSU CSCI 3710 Software Development course. 
 
 # Team Members
 - Austin V.
